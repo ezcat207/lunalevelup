@@ -1,0 +1,59 @@
+name: Bug Report
+description: "Bug or unexpected behavior. Must include Observation and Acceptance Criteria."
+title: "Bug: "
+labels: []
+assignees: []
+
+body:
+  - type: textarea
+    id: background
+    attributes:
+      label: Background
+      description: "Brief context about the affected area."
+      placeholder: "The browse page shows..."
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: Observation (观察到的情况)
+      description: "What exactly did you see? Include steps to reproduce, console errors, screenshots."
+      placeholder: |
+        1. Go to /browse
+        2. Click on drama X
+        3. See error Y in console
+        4. Screenshot: [attach]
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: "What should happen instead?"
+      placeholder: "The page should show..."
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria (验收标准)
+      description: "Verifiable conditions that confirm the fix."
+      placeholder: |
+        - [ ] Page loads without errors
+        - [ ] Drama X displays correctly
+        - [ ] No regression on existing functionality
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: "Bug severity level."
+      options:
+        - Low
+        - Medium
+        - High
+        - Critical
+      default: 1
+    validations:
+      required: true

@@ -1,0 +1,73 @@
+name: Feature Request
+description: "New feature or enhancement proposal. Must include Observation and Acceptance Criteria."
+title: "Feature: "
+labels: []
+assignees: []
+
+body:
+  - type: textarea
+    id: background
+    attributes:
+      label: Background / Goal
+      description: "Why does this task exist? What problem does it solve?"
+      placeholder: "This feature is needed because..."
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: Observation (观察到的情况)
+      description: "Current situation. What did you observe that triggered this? Include evidence."
+      placeholder: "Currently when I visit the page, I see...\nThis affects users who...\nThis happens when..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: "What should the ideal outcome look like?"
+      placeholder: "The page should show..."
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria (验收标准)
+      description: "Concrete, verifiable completion conditions. Use checklist format."
+      placeholder: |
+        - [ ] User can see X on page Y
+        - [ ] Clicking Z shows result within 2 seconds
+        - [ ] Error state shows helpful message
+    validations:
+      required: true
+  - type: textarea
+    id: out_of_scope
+    attributes:
+      label: Out of Scope
+      description: "What will NOT be done in this task."
+      placeholder: "Will NOT include mobile app support (Phase 3)..."
+    validations:
+      required: false
+  - type: textarea
+    id: associations
+    attributes:
+      label: Associations
+      description: "Related roadmap items, milestones, or issues."
+      placeholder: |
+        - Roadmap: Phase 2
+        - Related Issues: #N
+    validations:
+      required: false
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: "Task priority level."
+      options:
+        - Low
+        - Medium
+        - High
+        - Critical
+      default: 1
+    validations:
+      required: true
